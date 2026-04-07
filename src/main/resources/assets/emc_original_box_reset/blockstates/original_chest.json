@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "emc_original_box_reset:block/original_chest" },
+    "facing=south": { "model": "emc_original_box_reset:block/original_chest", "y": 180 },
+    "facing=west": { "model": "emc_original_box_reset:block/original_chest", "y": 270 },
+    "facing=east": { "model": "emc_original_box_reset:block/original_chest", "y": 90 }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "emc_original_box_reset:block/original_chest_planks"
+  }
+}
